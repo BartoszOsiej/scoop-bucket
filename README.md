@@ -1,4 +1,10 @@
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=130&section=header&text=scoop-bucket&fontSize=32&animation=fadeIn" width="100%" />
+
 <div align="center">
+
+[![Typing SVG](https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=18&duration=3000&pause=1200&color=58A6FF&center=true&vCenter=true&width=600&height=45&lines=Scoop%20bucket%20%E2%80%94%20scoop%20install%20%3Ctool%3E%20from%20BartoszOsiej%20bucket%20%7C%20signed%20Rust%20security%20tools)](https://github.com/BartoszOsiej/scoop-bucket)
+
+</div><div align="center">
 
 # 🪣 BartoszOsiej Scoop Bucket
 
